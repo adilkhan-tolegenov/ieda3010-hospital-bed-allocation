@@ -1,0 +1,8 @@
+# Python 3.10+ (Google Colab works out of the box; the notebooks install PuLP themselves in Colab)
+pulp==2.9.0        # bundles the CBC 2.10.3 solver
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+openpyxl>=3.1
+matplotlib>=3.7
+jupyter            # only to run the notebooks locally

@@ -1,0 +1,7 @@
+# The MIMIC-IV demo is downloaded from PhysioNet (see README), not stored in the repository
+mimic-iv-clinical-database-demo-2.2.zip
+mimic-iv-clinical-database-demo-2.2/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
